@@ -7,11 +7,11 @@
 
 | Step 1/5 — CPU Socket AM5 (Pin-1 Alignment) | Step 2/5 — Dual-Channel DDR5 (`A2` & `B2`) |
 | :---: | :---: |
-| ![Step 1 CPU AM5](docs/step1-cpu.jpg) | ![Step 2 DDR5](docs/step2-ddr5.jpg) |
+| ![Step 1 CPU AM5](docs/step1-cpu.png) | ![Step 2 DDR5](docs/step2-ddr5.png) |
 
 | Progressive Disclosure — `DDR5 DIMM Specs` Drawer | `POST OK` — All 5/5 Zones Verified Green |
 | :---: | :---: |
-| ![DDR5 Pinout Drawer](docs/step2-pinout-drawer.jpg) | ![POST OK](docs/step6-post-ok.jpg) |
+| ![DDR5 Pinout Drawer](docs/step2-ddr5-specs.png) | ![POST OK](docs/step6-post-ok.png) |
 
 ---
 
